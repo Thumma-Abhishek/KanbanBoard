@@ -1,0 +1,478 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+ul{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+    padding:5px;
+    
+}
+.header-logo img{
+    height:40px;
+    width:auto;
+    margin:6px;
+}
+
+ nav{
+    background-color: #0f0e0e;
+    
+} 
+/* .header-logo { 
+    margin:0px;
+    padding:0px;
+    display:flex;
+    align-items:flex-start;
+    justify-content:flex-start;
+} 
+header nav .header-logo img{
+    height:36px;
+    width:auto; */ 
+    /* display:block;
+    margin:0;
+    padding:0;
+} */
+
+li{
+    list-style: none;
+    margin-left: 17px;
+    font-size: 15px;
+    color:white;
+    text-align: center;
+    padding: 10px ;
+}
+li:hover{
+    background-color: rgb(34, 33, 33);
+    cursor: pointer;
+    border-radius: 5px;
+}
+/* .header-logo{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+    text-decoration: none;
+} */
+ .outer-container{
+    margin:5px 0px 0px 10px;
+    /* padding:10px; */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color:rgb(243, 243, 243) ;
+ }  /* make the header row and table cells behave like a flex row */
+
+    /* header '+' larger clickable area */
+    #new-card-header{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        width:36px;
+        height:36px;
+        cursor:pointer;
+    }
+
+    .del-btn{
+        background: transparent;
+        border: none;
+        color: #b00;
+        font-size: 14px;
+        margin-left: 6px;
+        cursor: pointer;
+    }
+    .del-btn:hover{ color: #700; }
+    .inner-container table{
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+        background-color: rgb(243, 243, 243);
+    }
+
+    .inner-container thead tr{
+        display: flex;
+        width: 100%;
+        height: 100%;
+        background-color: rgb(243, 243, 243);
+    }
+
+    .inner-container th, .inner-container td{
+        flex: 1;
+        display: flex;
+        padding: 10px;
+    }
+
+    .box1, .box2, .box3, .box4{
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 8px;
+        padding-left: 10px;
+        width: 100%;
+    }
+    .inner-container tbody tr{
+        display: flex;
+        width: 100%;
+        height: 100%;
+         background-color: rgb(243, 243, 243);
+    }
+
+    .box1-content1 {
+        white-space: nowrap;
+    }
+
+    .box1-content2{
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        border: none; 
+    }
+    .box1-content2:hover{
+        background-color: rgb(200, 200, 200, 0.4);
+        border-radius: 50%;
+        height:25px;
+        width:25px;
+        justify-content: center;
+    }
+   .inner-content{
+        font-size: 13px;
+        color: rgb(34, 34, 34);
+        width: 100%;
+          background-color: white;
+        
+   }
+    .element{
+     margin: 0;
+     background-color: rgb(248, 204, 204);
+     width: 100%;
+     padding:4px;
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     gap: 6px;
+     border:1px solid rgb(69, 68, 68);
+     height:fit-content;
+     border-radius:5px;
+     transition: transform 0.2s ease-in ;
+    }
+    .element:hover{
+        transform: translateY(-3px);
+    }
+
+    /* Make element headings and popup text share the same visual style */
+    .element h5 {
+        font-size: 13px;
+        color: rgb(34, 34, 34);
+        font-weight: normal;
+        margin: 0;
+    }
+
+    /* #popup .change, #popup input {
+        font-family: inherit;
+        font-size: 13px;
+        color: rgb(34, 34, 34);
+        font-weight: normal;
+    } */
+    /* dragging visual feedback */ */
+    .dragging{
+        opacity: 0.3;
+    }
+
+    .drag-over{
+        background-color: rgba(0,0,0,0.03);
+        border-radius: 0px;
+    }
+    .element-content{
+        display: flex;
+        flex-direction: column;
+       gap:5px;
+        width: 100%;
+        background-color: #ffffff;
+        padding: 8px;
+    }
+    /* .btn{
+        padding: 6px 12px;
+       
+    } */
+    /* Modal styles */
+    /* .modal{
+        position: fixed;
+        inset: 0;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0,0,0,0.4);
+        z-index: 9999;
+    }
+    .modal.show{ display: flex; }
+    .modal-content{
+        background: #fff;
+        padding: 16px;
+        border-radius: 8px;
+        width: 320px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+    .modal-content h3{ margin-bottom: 8px; }
+    .modal-content input, .modal-content textarea{
+        width: 100%;
+        margin-bottom: 8px;
+        padding: 6px 8px;
+        border:1px solid #ccc;
+        border-radius:4px;
+    }
+    .modal-actions{ display:flex; gap:8px; justify-content:flex-end; }
+    .close-btn{ float:right; background:transparent; border:none; font-size:20px; cursor:pointer; }
+   
+   */ .btn{
+        display: block;
+        margin: 10px auto;
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        background: #f3f3f3;
+        cursor: pointer;
+    }
+   /* #overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+  display: none;
+  z-index: 10; */
+/* } */
+
+/* #popup {
+    width:40%;
+    height:40%;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: none;
+  z-index: 20;
+  overflow-y: auto;
+} */
+/* Column modal styles */
+#columnModal{
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.3);
+    z-index: 30;
+}
+#columnModal .modal-content{
+    background: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    width: 320px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+/* ensure inputs inside modal match element text style */
+#columnModal input, #columnModal select{ width:100%; padding:6px; margin-top:4px; }
+
+/* Simple content styles for standalone pages */
+main{ font-family: Arial, sans-serif; color: #222; }
+header nav ul{ 
+    gap:25px;
+}
+header nav ul li a{ 
+    color: white; 
+    text-decoration: none;
+     /* padding: 6px;   */
+     display:inline-block;
+ }
+    .colors{
+        display:none;
+        cursor:pointer;
+        width: 60px;
+        height: 30px;
+        margin:5px;
+        padding: 8px;
+        border-radius: 5px;
+        text-align: center;
+        font-weight: bold;
+        transition: transform 0.2s;
+        font-size: 10px;
+        /* border: 1px solid #333; */
+    }
+    .colors:hover{
+        transform: translatey(-2px);
+        /* border: 1px solid #333; */
+    }
+    
+    /* Color samples */
+    .colors:nth-child(1){ background-color: #FFFF99; }
+.colors:nth-child(2){ background-color: #66FF66; }
+.colors:nth-child(3){ background-color: #9999FF; }
+.colors:nth-child(4){ background-color: #FF6666; }
+.colors:nth-child(5){ background-color: #FFD580; }
+.colors:nth-child(6){ background-color: #99FFFF; }
+.colors:nth-child(7){ background-color: #CC99CC; }
+.colors:nth-child(8){ background-color: #f878f8; }
+
+
+    /* remove underline on navbar links */
+
+nav li:hover{
+  text-decoration: none;
+  outline: none;
+  border-bottom: 2px solid #66FF66;
+  /* padding:2px; */
+}
+/* ======================
+   FIXED CARD STYLES
+   ====================== 
+
+.element{
+  background-color: #ffffff;   /* neutral default 
+  border-radius: 6px;
+  padding: 6px;
+  cursor: grab;
+}
+
+/* REMOVE border from CSS (JS controls it now) */
+/* .element { border: none; } 
+
+.color-palette{
+  display: none;
+  margin-top: 10px;
+}
+
+.colors{
+  width: 90px;
+  padding: 6px;
+  margin: 4px 0;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #aaa;
+  text-align: center;
+}
+
+.colors:hover{
+  transform: scale(1.03);
+}
+
+/* popup always neutral 
+#popup{
+  background: #ffffff !important;
+  border-radius: 8px;
+}
+ */
+#popup {
+  width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  padding: 0;
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.popup-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.close-x {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.popup-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.popup-body label {
+  font-size: 13px;
+  color: #444;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.popup-body input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.popup-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 14px 20px;
+  border-top: 1px solid #eee;
+}
+
+.btn-primary {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #f0f0f0;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.color-picker {
+  display: flex;
+  gap: 8px;
+}
+
+.color-picker span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.color-picker span:hover {
+  border-color: #333;
+}
+
+.color-picker span:nth-child(1){ background:#FFFF99; }
+.color-picker span:nth-child(2){ background:#66FF66; }
+.color-picker span:nth-child(3){ background:#9999FF; }
+.color-picker span:nth-child(4){ background:#FF6666; }
+.color-picker span:nth-child(5){ background:#FFD580; }
+.color-picker span:nth-child(6){ background:#99FFFF; }
+.color-picker span:nth-child(7){ background:#CC99CC; }

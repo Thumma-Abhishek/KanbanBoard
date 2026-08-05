@@ -1,0 +1,71 @@
+/* =========================
+   SERVICES PAGE STYLES
+   ========================= */
+
+main {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(9, 30, 66, 0.15);
+}
+
+/* Page title */
+main h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #172b4d;
+  margin-bottom: 12px;
+}
+
+/* Intro paragraph */
+main > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5e6c84;
+  margin-bottom: 24px;
+}
+
+/* Service section */
+.service {
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #f4f5f7;
+  border-left: 4px solid #29cc00;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+/* Hover effect */
+.service:hover {
+  background: #ebecf0;
+}
+
+/* Service heading */
+.service h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #172b4d;
+  margin-bottom: 6px;
+}
+
+/* Service description */
+.service p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #42526e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  main {
+    padding: 16px !important;
+  }
+
+  main h1 {
+    font-size: 24px;
+  }
+
+  .service {
+    padding: 14px;
+  }
+}
+

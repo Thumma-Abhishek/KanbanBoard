@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="header-logo">
+                <a href="index.html" class="header-logo"><img src="logo.png" alt="Logo"></a>
+            </div>
+            <ul>  
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li style="background-color: rgb(49, 218, 3);"><a href="signin.html">Sign In/Out</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container" style="background-color: rgb(243, 243, 243);">
+        <div class="outer-container">
+            <div><h4>My First Board</h4></div>
+        <div id="new-card-header" style="margin-left: 15px; background-color: #c6f7ae; border-radius:100%;width: 27px;
+        padding:2px;height:27px; cursor: pointer;"><h2>+</h2></div>
+        </div>
+    </div>
+    <div class="inner-container">
+
+       <table border="4" style="border:1px solid lightgray; width: 95%; height: 80vh; text-align: center; margin:auto;">
+        <thead>
+        <tr>
+            <th class="box1">
+                <div class="box1-content1">TO DO</div>
+                <div class="box1-content2 add-btn" data-column="0" style="color:rgb(127, 208, 4)"><h2>+</h2></div>
+            </th>
+            <th class="box2">
+                <div class="box1-content1">IN PROGRESS</div>
+                <div class="box1-content2 add-btn" data-column="1" style="color:rgb(127, 208, 4)"><h2>+</h2></div>
+            </th>
+            <th class="box3">
+                <div class="box1-content1">REVIEW</div>
+                <div class="box1-content2 add-btn" data-column="2" style="color:rgb(127, 208, 4)"><h2>+</h2></div>
+            </th>
+            <th class="box4">
+                <div class="box1-content1">DONE</div>
+                <div class="box1-content2 add-btn" data-column="3" style="color:rgb(127, 208, 4)"><h2>+</h2></div>
+            </th>
+        </tr>
+        </thead>
+        <tbody>
+       
+    
+            <tr class="inner-content">
+                <td class="element-content">
+                       <div class="element" id="card1" draggable="true" ondragstart="drag(event)" style="background-color: #FFFF99;">Card 1</div>
+                </td>
+                <td class="element-content">
+                        <div class="element" id="card3" draggable="true" ondragstart="drag(event)" style="background-color: #9999FF;">Card 3</div>
+                </td>
+                <td class="element-content">
+                        <div class="element" id="card5" draggable="true" ondragstart="drag(event)" style="background-color: #FF6666;">Card 5</div>
+                </td>
+                <td class="element-content">
+                        <div class="element" id="card7" draggable="true" ondragstart="drag(event)" style="background-color: #66FF66;">Card 7</div>
+                </td>
+            </tr>
+        </tbody>
+       </table>
+    </div>
+       <!-- <button class="btn" onclick="toggle()">hide and show</button> -->
+        <!-- <button class="box" style=" margin:50px;
+    width: 500px;
+    height:500px;
+    background-color:transparent;
+    backdrop-filter: blur(5px);
+    display: block;" onclick="toggle()">hello</button>
+    </div> -->
+    <div id="overlay"></div>
+
+<div id="popup">
+  <div class="popup-header">
+    <h3>Edit Card</h3>
+    <button class="close-x" onclick="closePopup()">×</button>
+  </div>
+
+  <div class="popup-body">
+    <label>
+      Card title
+      <input type="text" id="cardInput" placeholder="Enter card title">
+    </label>
+
+    <label>
+      Card color
+      <div class="color-picker">
+        <span data-color="#FFFF99"></span>
+        <span data-color="#66FF66"></span>
+        <span data-color="#9999FF"></span>
+        <span data-color="#FF6666"></span>
+        <span data-color="#FFD580"></span>
+        <span data-color="#99FFFF"></span>
+        <span data-color="#CC99CC"></span>
+      </div>
+    </label>
+  </div>
+
+  <div class="popup-footer">
+    <button class="btn-secondary" onclick="closePopup()">Cancel</button>
+    <button class="btn-primary" id="saveCard">Save</button>
+  </div>
+</div>
+
+
+<!-- Column creation modal -->
+<div id="columnModal" style="display:none;">
+    <div class="modal-content">
+        <h3>Add Column</h3>
+        <label>Title<br>
+            <input id="colTitle" type="text" placeholder="Column title">
+        </label>
+        <br><br>
+        <label>Position<br>
+            <select id="colPosition">
+                <option value="append">Append (end)</option>
+                <option value="before">Insert before</option>
+                <option value="after">Insert after</option>
+            </select>
+        </label>
+        <br><br>
+        <label>Target column<br>
+            <select id="colTarget"></select>
+        </label>
+        <br><br>
+        <button id="colSave">Save</button>
+        <button id="colCancel">Cancel</button>
+    </div>
+</div>
+    <script src="style.js"></script>
+</body>
+</html>
